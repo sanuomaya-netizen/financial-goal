@@ -23,7 +23,7 @@ jobs:
       - name: Prepare web files
         run: |
           mkdir -p www
-          cp -r index.html manifest.json sw.js css js icons www/
+          cp index.html manifest.json sw.js css js icons www/
 
       - name: Install Capacitor
         run: npm install
