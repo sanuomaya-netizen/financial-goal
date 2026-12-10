@@ -1,7 +1,7 @@
 /* GlobalGoal service worker: works offline, refreshes cached files in the background.
    Bump CACHE when you want every device to drop its old copy at once. */
-var CACHE = 'globalgoal-v3';
-var ASSETS = ['./', 'index.html', 'css/style.css', 'js/i18n.js', 'js/app.js', 'manifest.json', 'icons/icon-192.png', 'icons/icon-512.png'];
+var CACHE = 'globalgoal-v4';
+var ASSETS = ['./', 'index.html', 'style.css', 'i18n.js', 'app.js', 'manifest.json', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(ASSETS); }).then(function () { return self.skipWaiting(); }));
